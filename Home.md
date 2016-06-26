@@ -59,7 +59,7 @@ Python wrapper:
         def destruct():
             pass
 
-## Builtin types
+## Types
 <table>
 <tr><th>Type</th><th>gxxtypes representation</th><th>ctypes representation</th></tr>
 <tr><td>void</td><td>t_void</td><td>None</td></tr>
