@@ -4,7 +4,7 @@ Welcome to the gxxtypes wiki!
 
 ## Built-in types
 <table>
-<tr><th>C++ type</th><th>Representation</th></tr>
+<tr><th>Type</th><th>Representation</th></tr>
 <tr><td>void</td><td>t_void</td></tr>
 <tr><td>void*</td><td>t_void.ptr()</td></tr>
 <tr><td>char</td><td>t_bool</td></tr>
