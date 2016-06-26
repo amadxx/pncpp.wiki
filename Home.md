@@ -3,6 +3,12 @@ Simple wrapper (based on ctypes) for C++ shared librares compiled by GCC
 
 # Overview 
 
+Gxxtypes allows to easily wrap C++ classes in shared libraries loaded by ctypes on Linux and Windows.
+
+It calls methods directrly using ctypes, so anythyng should be modified in library.
+
+GCC style name mangling is used to generate function name signature, so only libraries compiled by gcc are supported.
+
 ## Wrapping a C++ class exapmle
 
 See more examples at: https://github.com/amadxx/gxxtypes/tree/master/examples
