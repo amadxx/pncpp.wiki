@@ -75,5 +75,10 @@ Python wrapper:
 
 <tr><td>long long</td><td>t_long_long</td><td>c_longlong</td></tr>
 <tr><td>unsigned long long</td><td>t_unsigned_long_long</td><td>c_ulonglong</td></tr>
+<tr><td>UserClass</td><td>UserClass</td><td>Structure</td></tr>
+<tr><td>UserClass*</td><td>UserClass.ptr()</td><td>POINTER(Structure)</td></tr>
+<tr><td>UserClass&</td><td>UserClass.ref()</td><td>POINTER(Structure)</td></tr>
+<tr><td>const UserClass*</td><td>UserClass.const().ptr()</td><td>POINTER(Structure)</td></tr>
+<tr><td>const UserClass&</td><td>UserClass.const().ref()</td><td>POINTER(Structure)</td></tr>
 
 </table>
