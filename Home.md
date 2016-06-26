@@ -26,3 +26,53 @@ Welcome to the gxxtypes wiki!
 <tr><td>unsigned long long</td><td>t_unsigned_long_long</td></tr>
 
 </table>
+
+## Wrapping a C++ class
+
+### Example
+
+C++ code:
+    
+    // MyClass.h
+    class MyClass
+    {
+        MyClass();
+        int foo(short);
+        ~MyClass();
+    };
+
+    // MyClass.cpp
+    MyClass::MyClass()
+    {
+    }
+
+    int foo(short x)
+    {
+        return x*3;
+    }
+
+    MyClass::~MyClass()
+    {
+    }
+
+Python wrapper:
+
+    from gxxtypes import *
+    
+    cxx_struct(virtual=False)
+    class MyClass:
+
+        def __init__():
+            super(MyClass, self).__init__()
+
+        @cxx_constructor()
+        def construct():
+            pass
+
+        @cxx_method(t_int, t_short)
+        def foo(x):
+            pass
+
+        @cxx_destructor()
+        def destruct():
+            pass
