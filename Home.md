@@ -95,30 +95,30 @@ Output:
 
 ## Types
 <table>
-<tr><th>Type</th><th>gxxtypes representation</th><th>ctypes representation</th></tr>
-<tr><td>void</td><td>t_void</td><td>None</td></tr>
-<tr><td>void*</td><td>t_void.ptr()</td><td>c_void_p</td></tr>
-<tr><td>char</td><td>t_char</td><td>c_char</td></tr>
-<tr><td>char*</td><td>t_char.ptr()</td><td>POINTER(c_char)</td></tr>
-<tr><td>char&</td><td>t_char.ref()</td><td>POINTER(c_char)</td></tr>
-<tr><td>const char*</td><td>t_char.const().ptr()</td><td>POINTER(c_char)</td></tr>
-<tr><td>const char&</td><td>t_char.const().ref()</td><td>POINTER(c_char)</td></tr>
-<tr><td>signed char</td><td>t_signed_char</td><td>c_char</td></tr>
-<tr><td>unsigned char</td><td>t_unsigned_char</td><td>c_char</td></tr>
-<tr><td>short</td><td>t_short</td><td>c_short</td></tr>
-<tr><td>unsigned short</td><td>t_unsigned_short</td><td>c_ushort</td></tr>
-<tr><td>int</td><td>t_int</td><td>c_int</td></tr>
-<tr><td>unsigned int</td><td>t_unsigned_int</td><td>c_uint</td></tr>
+<tr><th>Type</th><th>gxxtypes representation</th><th>ctypes representation</th><th>Notes</th></tr>
+<tr><td>void</td><td>t_void</td><td>None</td><td></td></tr>
+<tr><td>void*</td><td>t_void.ptr()</td><td>c_void_p</td><td>Not implemented</td></tr>
+<tr><td>char</td><td>t_char</td><td>c_char</td><td></td></tr>
+<tr><td>char*</td><td>t_char.ptr()</td><td>POINTER(c_char)</td><td></td></tr>
+<tr><td>char&</td><td>t_char.ref()</td><td>POINTER(c_char)</td><td></td></tr>
+<tr><td>const char*</td><td>t_char.const().ptr()</td><td>POINTER(c_char)</td><td></td></tr>
+<tr><td>const char&</td><td>t_char.const().ref()</td><td>POINTER(c_char)</td><td></td></tr>
+<tr><td>signed char</td><td>t_signed_char</td><td>c_char</td><td></td></tr>
+<tr><td>unsigned char</td><td>t_unsigned_char</td><td>c_char</td><td></td></tr>
+<tr><td>short</td><td>t_short</td><td>c_short</td><td></td></tr>
+<tr><td>unsigned short</td><td>t_unsigned_short</td><td>c_ushort</td><td></td></tr>
+<tr><td>int</td><td>t_int</td><td>c_int</td><td></td></tr>
+<tr><td>unsigned int</td><td>t_unsigned_int</td><td>c_uint</td><td></td></tr>
 
-<tr><td>long</td><td>t_long</td><td>c_long</td></tr>
-<tr><td>unsigned long</td><td>t_unsigned_long</td><td>c_ulong</td></tr>
+<tr><td>long</td><td>t_long</td><td>c_long</td><td></td></tr>
+<tr><td>unsigned long</td><td>t_unsigned_long</td><td>c_ulong</td><td></td></tr>
 
-<tr><td>long long</td><td>t_long_long</td><td>c_longlong</td></tr>
-<tr><td>unsigned long long</td><td>t_unsigned_long_long</td><td>c_ulonglong</td></tr>
-<tr><td>UserClass</td><td>UserClass</td><td>Structure</td></tr>
-<tr><td>UserClass*</td><td>UserClass.ptr()</td><td>POINTER(Structure)</td></tr>
-<tr><td>UserClass&</td><td>UserClass.ref()</td><td>POINTER(Structure)</td></tr>
-<tr><td>const UserClass*</td><td>UserClass.const().ptr()</td><td>POINTER(Structure)</td></tr>
-<tr><td>const UserClass&</td><td>UserClass.const().ref()</td><td>POINTER(Structure)</td></tr>
+<tr><td>long long</td><td>t_long_long</td><td>c_longlong</td><td></td></tr>
+<tr><td>unsigned long long</td><td>t_unsigned_long_long</td><td>c_ulonglong</td><td></td></tr>
+<tr><td>UserClass</td><td>UserClass</td><td>Structure</td><td></td></tr>
+<tr><td>UserClass*</td><td>UserClass.ptr()</td><td>POINTER(Structure)</td><td></td></tr>
+<tr><td>UserClass&</td><td>UserClass.ref()</td><td>POINTER(Structure)</td><td></td></tr>
+<tr><td>const UserClass*</td><td>UserClass.const().ptr()</td><td>POINTER(Structure)</td><td></td></tr>
+<tr><td>const UserClass&</td><td>UserClass.const().ref()</td><td>POINTER(Structure)</td><td></td></tr>
 
 </table>
