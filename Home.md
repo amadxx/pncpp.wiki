@@ -78,7 +78,7 @@ Usage:
     
         x = HelloWorld("Hello, world!")
         x.print_text(42)
-        x.struct.text = "Other text from python"
+        x.text = "Other text from python"
         x.print_text(777)
     
         x.destroy()
@@ -100,9 +100,10 @@ Output:
 <tr><td>void*</td><td>t_void.ptr()</td><td>c_void_p</td><td></td></tr>
 <tr><td>char</td><td>t_char</td><td>c_char</td><td></td></tr>
 <tr><td>char*</td><td>t_char.ptr()</td><td>POINTER(c_char)</td><td></td></tr>
-<tr><td>char*</td><td>t_char_p</td><td>c_char_p</td><td>NUL terminated</td></tr>
+<tr><td>char*</td><td>t_char_p</td><td>c_char_p</td><td>Use for strings</td></tr>
 <tr><td>char&</td><td>t_char.ref()</td><td>POINTER(c_char)</td><td></td></tr>
 <tr><td>const char*</td><td>t_char.const().ptr()</td><td>POINTER(c_char)</td><td></td></tr>
+<tr><td>const char*</td><td>t_char_p.const()</td><td>c_char_p</td><td>Use for strings</td></tr>
 <tr><td>const char&</td><td>t_char.const().ref()</td><td>POINTER(c_char)</td><td></td></tr>
 <tr><td>signed char</td><td>t_signed_char</td><td>c_char</td><td></td></tr>
 <tr><td>unsigned char</td><td>t_unsigned_char</td><td>c_char</td><td></td></tr>
