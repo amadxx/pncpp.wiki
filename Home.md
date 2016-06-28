@@ -97,9 +97,10 @@ Output:
 <table>
 <tr><th>Type</th><th>gxxtypes representation</th><th>ctypes representation</th><th>Notes</th></tr>
 <tr><td>void</td><td>t_void</td><td>None</td><td></td></tr>
-<tr><td>void*</td><td>t_void.ptr()</td><td>c_void_p</td><td>Not implemented</td></tr>
+<tr><td>void*</td><td>t_void.ptr()</td><td>c_void_p</td><td></td></tr>
 <tr><td>char</td><td>t_char</td><td>c_char</td><td></td></tr>
 <tr><td>char*</td><td>t_char.ptr()</td><td>POINTER(c_char)</td><td></td></tr>
+<tr><td>char*</td><td>t_char_p</td><td>c_char_p</td><td>NUL terminated</td></tr>
 <tr><td>char&</td><td>t_char.ref()</td><td>POINTER(c_char)</td><td></td></tr>
 <tr><td>const char*</td><td>t_char.const().ptr()</td><td>POINTER(c_char)</td><td></td></tr>
 <tr><td>const char&</td><td>t_char.const().ref()</td><td>POINTER(c_char)</td><td></td></tr>
