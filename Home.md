@@ -1,8 +1,6 @@
 # pncpp
 Python native C++ library wrapper and name mangle tool
 
-See [wiki](https://github.com/amadxx/pncpp/wiki) for more information.
-
 # Overview 
 
 pncpp allows to easily wrap C++ classes in shared libraries loaded by ctypes on Linux and Windows.
@@ -11,7 +9,40 @@ It calls methods directrly using ctypes, so nothing should be modified in librar
 
 GCC style name mangling is used to generate function name signature, so only libraries compiled by gcc are supported.
 
-## Wrapping a C++ class example
+## How to use
+### Simple function example
+Create .cpp file with your code:
+    
+    int sum(int a, int b)
+    {
+        return a + b;
+    }
+
+Compile it to shared library:
+    
+    g++ file.cpp -shared -fpic -o mylib.so
+
+Decorate python method via `@cxx_method`:
+    
+    from pncpp import *
+    
+    @cxx_method(t_int, t_int, t_int, name="sum")
+    sum(a, b):
+        pass
+
+Link load library and link method to it:
+    
+     import ctypes
+
+     mylib = ctypes.CDLL("mylib.so")
+     sum.link_with(mylib)
+
+Use it:
+    
+    print sum(2, 5)  # will print 7
+
+  
+### Simple C++ class example
 
 C++ code:
     
