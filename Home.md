@@ -3,11 +3,11 @@ Python native C++ library wrapper and name mangle tool
 
 # Overview 
 
-pncpp allows to easily wrap C++ classes in shared libraries loaded by ctypes on Linux and Windows.
+pncpp allows to mirror C++ classes from shared libraries loaded by ctypes (on Linux and Windows).
 
 It calls methods directrly using ctypes, so nothing should be modified in library.
 
-GCC style name mangling is used to generate function name signature, so only libraries compiled by gcc are supported.
+GCC ABI is used, so only libraries compiled by gcc are supported.
 
 ## How to use
 
