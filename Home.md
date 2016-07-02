@@ -10,6 +10,15 @@ It calls methods directrly using ctypes, so nothing should be modified in librar
 GCC style name mangling is used to generate function name signature, so only libraries compiled by gcc are supported.
 
 ## How to use
+
+1. Create .cpp file with your code
+2. Compile it to shared library: `g++ file.cpp -shared -fpic -o mylib.so`
+3. Decorate python methots by `@cxx_method`
+4. To create class mirror in python inherit from `CXXStruct` and decorate by `@cxx_struct`
+5. Load library via ctypes: `mylib = ctypes.CDLL("mylib.so")`
+6. Link non-class methods directly: `some_func.link_with(mylib)`
+7. Link class methods: `SomeClass.link_with(mylib)`
+
 ### Simple function example
 Create .cpp file with your code:
     
