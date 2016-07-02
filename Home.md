@@ -1,11 +1,13 @@
-# gxxtypes
-Simple wrapper (based on ctypes) for C++ shared librares.
+# pncpp
+Python native C++ library wrapper and name mangle tool
+
+See [wiki](https://github.com/amadxx/pncpp/wiki) for more information.
 
 # Overview 
 
-Gxxtypes allows to easily wrap C++ classes in shared libraries loaded by ctypes on Linux and Windows.
+pncpp allows to easily wrap C++ classes in shared libraries loaded by ctypes on Linux and Windows.
 
-It calls methods directrly using ctypes, so anythyng should be modified in library.
+It calls methods directrly using ctypes, so nothing should be modified in library.
 
 GCC style name mangling is used to generate function name signature, so only libraries compiled by gcc are supported.
 
@@ -44,10 +46,10 @@ C++ code:
 
 Python wrapper:
 
-    from gxxtypes import *
+    from pncpp import *
     import ctypes
     
-    @cxx_struct(virtual=False)
+    @cxx_struct(virtual=0)
     class HelloWorld(CXXStruct):
     
         _fields_ = [("text", ctypes.c_char_p)]
@@ -91,7 +93,6 @@ Output:
     print_text: Other text from python
     some_int: 777
     HelloWorld::~HelloWorld(0x24f0090)
-
 
 ## Types
 <table>
